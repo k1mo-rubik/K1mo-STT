@@ -1,0 +1,6 @@
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <!-- MSBuild's tracker can exceed MAX_PATH in ggml's nested CMake compiler probes. -->
+  <PropertyGroup Condition="$(MSBuildProjectName.StartsWith('cmTC_'))">
+    <TrackFileAccess>false</TrackFileAccess>
+  </PropertyGroup>
+</Project>

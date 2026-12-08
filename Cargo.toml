@@ -1,0 +1,22 @@
+[package]
+name = "k1mo-stt"
+version = "0.2.0"
+edition = "2024"
+
+[features]
+vulkan = ["whisper-rs/vulkan", "whisper-rs/raw-api"]
+
+[dependencies]
+cpal = "0.17.3"
+eframe = { version = "0.33.3", default-features = false, features = ["default_fonts", "glow"] }
+memmap2 = "0.9"
+rusqlite = { version = "0.37", features = ["bundled"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"
+tempfile = "3"
+unicode-ident = "1"
+ureq = "3"
+whisper-rs = "0.16"
+windows = { version = "0.62.2", features = ["Win32_Foundation", "Win32_Devices_Display", "Win32_Graphics_Direct3D", "Win32_Graphics_Direct3D12", "Win32_Graphics_Dxgi", "Wdk_Graphics_Direct3D"] }
+windows-sys = { version = "0.61", features = ["Win32_Foundation", "Win32_Graphics_Gdi", "Win32_System_DataExchange", "Win32_System_Memory", "Win32_System_IO", "Win32_System_LibraryLoader", "Win32_System_Threading", "Win32_UI_WindowsAndMessaging", "Win32_UI_Input_KeyboardAndMouse", "Win32_UI_Controls_Dialogs", "Win32_UI_Shell", "Win32_Media_Audio"] }

@@ -1,0 +1,5 @@
+[env]
+# Build whisper.cpp for the AVX2 baseline even on development machines with AVX-512.
+GGML_NATIVE = "OFF"
+GGML_AVX = "ON"
+GGML_AVX2 = "ON"
